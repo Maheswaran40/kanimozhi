@@ -1,7 +1,7 @@
 .parent{
     display: grid;
     width: 100%;
-    height: 350px;
+    height: 250px;
     grid-template-columns: repeat(4,1fr);
     column-gap: 20px;
 }
@@ -9,10 +9,14 @@ body{
     margin: 0;
 }
 .parent img{
-    height: 250px;
-    width: 100%;
+    height: 150px;
+    width: 70%;
 }
+.child{
+    display: flex;
+    flex-direction: column;
 
+}
 .main{
     padding: 0px 100px;
 }

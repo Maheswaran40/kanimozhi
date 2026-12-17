@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=\, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="../style/index.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 </head>
 <body>
     <h1>welcome to home page</h1>
@@ -12,18 +14,37 @@
 
     <h2>products</h2>
 
-  <div class="main">
-      <div class="parent">
-        <div class="child">
-            <img src="" alt="">
-            <span>name:</span>
-            <span>price:</span>
+
+    <button class="btn btn-primary" data-bs-toggle="offcanvas" data-bs-target="#searchCanvas">search</button>
+
+
+    <div class="offcanvas offcanvas-top " style="height: 500px;" id="searchCanvas">
+        <div class="offcanvas-header"><h1>Search</h1> <button class="btn-close" data-bs-dismiss="offcanvas"></button></div>
+        <div class="offcanvas-body">
+            <form class="input-group" onsubmit="searchFun(event)">
+                <input type="search" class="form-control" id="input">
+                <input type="submit" class="btn btn-success">
+            </form>
+            <br>
+            <div class="container">
+
+                <div class="row" id="searchData">
+                   
+                </div>
+
+            </div>
         </div>
+    </div>
+
+  <div class="main">
+      <div id="productData" class="parent">
         
+       
 
     </div>
   </div>
 
 
 </body>
+<script src="../script/index.js"></script>
 </html>
